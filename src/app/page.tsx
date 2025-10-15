@@ -1,0 +1,36 @@
+import React from "react";
+import Hero from "@/app/components/Home/Hero";
+import Companies from "@/app/components/Home/Companies";
+import Courses from "@/app/components/Home/Courses";
+import Plans from "@/app/components/Home/Plans";
+import Work from "@/app/components/Home/Work";
+import Featured from "@/app/components/Home/Featured";
+import FAQ from "@/app/components/Home/FAQ";
+import Mentor from "@/app/components/Home/Mentor";
+import Testimonial from "@/app/components/Home/Testimonials";
+import ContactForm from "@/app/components/ContactForm";
+import Newsletter from "@/app/components/Home/Newsletter";
+
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Workspace Hub",
+};
+
+export default function Home() {
+  return (
+    <main>
+      <Hero />
+      <Companies />
+      <Courses />
+      <Plans />
+      <Work />
+      <Featured />
+      <FAQ />
+      {/* <Mentor /> */}
+      <Testimonial />
+      <ContactForm/>
+      <Newsletter />
+    </main>
+  );
+}
